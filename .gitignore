@@ -1,0 +1,6 @@
+build/publish/
+scripts/wrapper-windows/bin/
+scripts/wrapper-windows/obj/
+*.user
+*.suo
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+  "name": "desktop-openweb",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "desktop:build": "pwsh -File .\\scripts\\build-wrapper.ps1",
+    "desktop:install": "pwsh -File .\\scripts\\install-wrapper.ps1",
+    "desktop:quit": "pwsh -File .\\scripts\\quit-wrapper.ps1",
+    "desktop:icons": "pwsh -File .\\scripts\\desktop-icons.ps1"
+  }
+}
